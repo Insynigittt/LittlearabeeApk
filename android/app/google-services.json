@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "747424774308",
+    "project_id": "littlearabee",
+    "storage_bucket": "littlearabee.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:747424774308:android:f4dfcbfd89ff1fdbf48e31",
+        "android_client_info": {
+          "package_name": "com.example.littlearabee"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "747424774308-drf1hobtrvrbpai0lssc3ua6hvd75ngl.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.littlearabee",
+            "certificate_hash": "e9104ef21be6a7c3dd4c62c5669f12e2b77d8c85"
+          }
+        },
+        {
+          "client_id": "747424774308-n9vgri53gu2nn536jrrldknc6iinjang.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBC_KmswCR7_8Lp2CfdgwS-wZjZS9jaLmk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "747424774308-91hkf1ogarr2emvcl839prito1c7n37b.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
